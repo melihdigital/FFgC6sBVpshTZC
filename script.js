@@ -424,7 +424,8 @@ document.addEventListener('DOMContentLoaded', () => {
                 toggleModal(setupRoundsModal, false);
                 toggleModal(setupTeamsModal, true);
             } else {
-                alert(`Please enter a number between 1 and ${maxVal}`);
+                noPointsBody.textContent = `Please enter a number between 1 and ${maxVal}`;
+                toggleModal(noPointsModal, true);
             }
         });
 

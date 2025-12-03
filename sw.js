@@ -1,15 +1,11 @@
-const CACHE_NAME = 'christmas-feud-v1';
+const CACHE_NAME = 'friendly-feud-v1';
 const ASSETS_TO_CACHE = [
     './',
     './index.html',
     './style.css',
     './script.js',
     './questions-en.js',
-    './questions-de.js',
-    './questions-fr.js',
-    './questions-es.js',
-    './questions-it.js',
-    './questions-pt.js',
+    './star.svg',
     './icons/icon-128.png',
     './icons/icon-512.png'
 ];
